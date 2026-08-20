@@ -33,6 +33,6 @@
     2. Esquemáticos
     3. Roles y actividades de miembros del equipo
     4. Inclusión de la IA
-      1. IA usada
-      2. Prompts realizados
-      3. Confirmacion de veracidad
+       1. IA usada
+       2. Prompts realizados
+       3. Confirmacion de veracidad
