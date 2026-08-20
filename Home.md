@@ -8,7 +8,7 @@
 
 
 ### Estructura de la documentación:
-1. Resumen general 
+[Resumen general](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Resumen-general)
    1. Motivación 
    2. Justificación
 2. Solución propuesta
