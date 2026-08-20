@@ -11,7 +11,7 @@
 1. [Resumen general](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Resumen-general)
    1. Motivación 
    2. Justificación
-2. Solución propuesta
+2. [Solución propuesta](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Soluci%C3%B3n-propuesta)
    1. Restricciones de diseño identificadas
    2. Arquitectura propuesta
    3. Desarrollo teórico modular
@@ -20,15 +20,15 @@
       3. Esquemático de hardware diseñados 
       4. Estándares de diseño de ingeniería aplicadas
       5. Modelo de negocio
-3. Resultados
+3. [Resultados](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Resultados)
     1. Confiduración experimental
     2. Análisis
-4. Autoevaluación de protocolo de pruebas
-5. Conclusiones
+4. [Autoevaluación de protocolo de pruebas](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Autoevaluaci%C3%B3n-de-protocolo-de-pruebas)
+5. [Conclusiones](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Conclusiones)
     1. Retos presentados
     2. Trabajo futuro 
     3. Referencias 
-6. Anexos
+6. [Anexos](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Anexos)
     1. Código fuente
     2. Esquemáticos
     3. Roles y actividades de miembros del equipo
