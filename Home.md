@@ -30,9 +30,8 @@
     3. Referencias 
 6. [Anexos](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Anexos)
     1. Código fuente
-    2. Esquemáticos
-    3. Roles y actividades de miembros del equipo
-    4. Inclusión de la IA
+    2. Roles y actividades de miembros del equipo
+    3. Inclusión de la IA
        1. IA usada
        2. Prompts realizados
        3. Confirmacion de veracidad
