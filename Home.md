@@ -1,4 +1,4 @@
-# Wiki de Challenge 1 IoT
+# Wiki de Challenge 2 IoT
 
 
 ### Integrantes:
