@@ -20,6 +20,11 @@
       3. Esquemático de hardware diseñados 
       4. Estándares de diseño de ingeniería aplicadas
       5. Modelo de negocio
+   4. Prototipo
+      1. Integración
+      2. Carcasa
+      3. Alimentación
+      4. Concideraciones de despliegue
 3. [Resultados](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Resultados)
     1. Confiduración experimental
     2. Análisis
