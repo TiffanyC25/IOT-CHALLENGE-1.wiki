@@ -30,7 +30,7 @@
     2. Análisis
 4. [Autoevaluación de protocolo de pruebas](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Autoevaluaci%C3%B3n-de-protocolo-de-pruebas)
 5. Banco de pruebas
-6. [Conclusiones](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Conclusiones)
+6. [Conclusiones](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/6.-Conclusiones)
     1. Retos presentados
     2. Trabajo futuro 
     3. Mejoras con respectos al Challenge #1
