@@ -7,6 +7,9 @@
 * Tiffany Cardona Perez
 
 
+### Video:
+[Happy & Moist Video](https://youtu.be/00vDGE4EjnQ)
+
 ### Estructura de la documentación:
 1. [Resumen general](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/Resumen-general)
    1. Motivación 
