@@ -29,7 +29,7 @@
       3. Alimentación
       4. Concideraciones de despliegue
 3. [Resultados](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/3.-Resultados)
-    1. Confiduración experimental
+    1. Configuración experimental
     2. Análisis
 4. [Autoevaluación de protocolo de pruebas](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/4.-Autoevaluaci%C3%B3n-de-protocolo-de-pruebas)
 5. [Banco de pruebas](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/5.-Banco-de-pruebas)
