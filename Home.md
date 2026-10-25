@@ -37,6 +37,9 @@
     1. Retos presentados
     2. Trabajo futuro 
     3. Mejoras con respectos al Challenge #1
+      1. Restricciones 
+      2. Estándares
+      3. Esquemático de hardware diseñados 
     4. Referencias 
 7. [Anexos](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/7.-Anexos)
     1. Código fuente
@@ -45,3 +48,4 @@
        1. IA usada
        2. Prompts realizados
        3. Confirmacion de veracidad
+       4. porcentaje de IA
