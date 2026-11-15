@@ -32,7 +32,7 @@
     1. Configuración experimental
     2. Análisis
 4. [Autoevaluación de protocolo de pruebas](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/4.-Autoevaluaci%C3%B3n-de-protocolo-de-pruebas)
-5. [Conclusiones](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/6.-Conclusiones)
+5. [Conclusiones](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/5.-Conclusiones)
     1. Retos presentados
     2. Trabajo futuro 
     3. Mejoras con respectos al Challenge #1
@@ -40,7 +40,7 @@
       2. Estándares
       3. Esquemático de hardware diseñados 
     4. Referencias 
-6. [Anexos](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/7.-Anexos)
+6. [Anexos](https://github.com/TiffanyC25/IOT-CHALLENGE-1/wiki/6.-Anexos)
     1. Código fuente
     2. Roles y actividades de miembros del equipo
     3. Inclusión de la IA
